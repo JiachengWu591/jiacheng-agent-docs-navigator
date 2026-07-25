@@ -1,15 +1,18 @@
 ## What This Project Does
 
-`learn_build_agent_docs_skill` is an Agent Skill that teaches coding agents to
-discover, organize, and learn from the *official* documentation of other AI
+`jiacheng-agent-docs-navigator` is a three-layer Agent Skill stack that discovers, 
+organizes, and teaches Claude how to learn from the *official* documentation of AI 
 coding agents — rather than relying on outdated training data or assumptions.
+
 Because tools like Claude Code, Gemini, and Codex change their commands, config,
-and workflows frequently, the skill provides a repeatable process: find the
-authoritative docs, map their structure, follow relevant links, extract
-operational knowledge, and package it into a reusable documentation skill. It
-currently targets Claude Code, Google Gemini (antigravity), and OpenAI Codex.
-The goal is not to copy docs, but to build a reliable discovery-and-learning
-workflow that produces accurate, grounded, source-verified answers.
+and workflows frequently, this project provides a repeatable discovery-and-learning 
+workflow that produces accurate, grounded, source-verified answers. It currently 
+targets Claude Code, Google Gemini (antigravity), and OpenAI Codex.
+
+**The Three Layers:**
+1. **Documentation Experts** — Three independent doc experts (claude-code-docs, codex-docs, antigravity-docs) that fetch and answer questions from live docs.
+2. **Concept Alignment** — A knowledge base that maps the same concept across all three tools, showing how each one solves the same problem differently.
+3. **Portable Skills** — Skill generators that translate a project's configuration from one tool to another.
 
 ## Development Setup
 
